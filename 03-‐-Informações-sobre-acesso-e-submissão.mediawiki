@@ -1,0 +1,6 @@
+* O Sistema Operacional do SDumont é o '''RedHat Linux 8.8'''.
+* O SDumont utiliza o Software Stack Smart Management Center (SMC) 1.7.4.
+* As conexões externas deverão obrigatoriamente ser feitas através da VPN do LNCC.
+* O acesso ao SDumont deve ser feito por meio de SSH através do host <tt>login.sdumont.lncc.br</tt>, após a conexão VPN ter sido estabelecida.
+** A instalação e configuração do cliente SSH (Linux ou Windows) para acessar o SDumont é de '''responsabilidade do próprio usuário(a)'''.
+* A submissão dos jobs '''deve ser feita''' através do gerenciador de recursos e filas Slurm, podendo ser realizada a partir de qualquer nó de login.
