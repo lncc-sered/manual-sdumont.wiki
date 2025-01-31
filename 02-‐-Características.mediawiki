@@ -61,6 +61,27 @@ Essas áreas de armazenamento devem ser utilizadas da seguinte forma:
 [https://github.com/lncc-sered/manual-sdumont/wiki/02-%E2%80%90-Caracter%C3%ADsticas Início]
 ----
 
+
+==Estrutura para Projetos do Programa Embaixadores==
+
+Os projetos do programa Embaixadores possuem uma particularidade na sua estrutura. 
+
+* Projeto Embaixador (raiz) da instituição:
+** HOMEDIR: <tt>/prj/SIGLA-INSTITUICAO</tt>
+** SCRATCH: <tt>/scratch/SIGLA-INSTITUICAO</tt>
+* Projeto de Utilização do Embaixadores:
+** HOMEDIR: <tt>/prj/SIGLA-INSTITUICAO/NOME-DO-PROJETO</tt>
+** SCRATCH: <tt>/scratch/SIGLA-INSTITUICAO/NOME-DO-PROJETO</tt>
+
+Traçando um exemplo com o LNCC, o Projeto Embaixador do LNCC se chamaria lncc. As contas do Embaixador e seus Auxiliares ficariam abaixo do account lncc e com diretórios HOME e SCRATCH em <tt>/prj/lncc</tt> e <tt>/scratch/lncc</tt>.
+
+Os Projetos de Utilização do Projeto Embaixador lncc poderiam ser as coordenações do próprio LNCC, como por exemplo a <tt>cotic</tt> e a <tt>cogea</tt>.
+
+Os diretórios HOME e SCRATCH dos usuários desses dois Projetos de Utilização ficariam em <tt>/prj/lncc/cotic</tt> e <tt>/scratch/lncc/cotic</tt>, e <tt>/prj/lncc/cogea</tt> e <tt>/scratch/lncc/cogea</tt>, respectivamente.
+
+[https://github.com/lncc-sered/manual-sdumont/wiki/02-%E2%80%90-Caracter%C3%ADsticas Início]
+----
+
 ==Utilização do Scratch com Striping==
 
 O Filesystem Lustre é composto de um conjunto subjacente de servidores de I/O e discos, chamados respectivamente de Object Storage Servers (OSSs) e Objetct Storage Targets (OSTs).
