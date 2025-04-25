@@ -90,7 +90,7 @@ O resultado apresenta que todos os 12 cores foram alocados no nó sdumont6085. O
 
 
 
-=Informações sobre a Utilização=
+=Informações sobre a Utilização do Cluster=
 
 Para obter informações sobre a utilização dos recursos do SDumont por um projeto, é possível utilizar um dos comandos abaixo:
 
@@ -102,6 +102,66 @@ Para obter informações sobre a utilização dos recursos do SDumont por um pro
 **'''OBS:''' a variável de ambiente <tt>"$USER"</tt> contém o seu login, logo, o comando da forma como está vai listar as informações para o seu usuário.
 
 Essa informação sobre a utilização também está disponível na [https://intranet.sdumont.lncc.br/ intranet do SDumont], acessível apenas para o coordenador de cada projeto.
+
+
+
+[https://github.com/lncc-sered/manual-sdumont/wiki/08-%E2%80%90-Verificando-status-e-utiliza%C3%A7%C3%A3o Início]
+----
+
+=Informações sobre a Utilização do Espaço de Amazenamento=
+
+As quotas de armazenamento para os projetos Standard, Premium, Embaixadores e Educacionais são únicas por projeto, compartilhada por todos os usuários.
+
+==HOMEDIR - Filesystem NFS /prj==
+
+```
+$ df -h /prj/PROJETO
+
+Sist. Arq.                                 Tam. Usado Disp. Uso% Montado em
+isilonsdnfs.sdumont.lncc.br:/ifs/PROJETO    XX   YY   ZZ    PP   /prj
+```
+
+Onde:
+* <i>XX</i>: Representa o tamanho da quota do projeto no Filesystem /prj (<tt>HOMEDIR</tt>).
+* <i>YY</i>: Representa o quanto está sendo utilizado da quota do projeto no Filesystem /prj (<tt>HOMEDIR</tt>).
+* <i>ZZ</i>: Representa o quanto está disponível da quota do projeto no Filesystem /prj (<tt>HOMEDIR</tt>).
+* <i>PP</i>: Representa o quanto está sendo utilizado, em porcentagem, da quota do projeto no Filesystem /prj (<tt>HOMEDIR</tt>).
+
+==SCRATCH - Filesystem Lustre /scratch==
+
+<b>Utilização do projeto</b>
+```
+$ lfs quota -h -g PROJETO /scratch
+
+Disk quotas for grp PROJETO (gid NUMERO-DO-GID-DO-PROJETO):
+     Filesystem    used   quota   limit   grace   files   quota   limit   grace
+       /scratch     YY      0k      XX       -     FF       0       0       -
+```
+Onde:
+* <i>XX</i>: Representa o tamanho da quota do projeto no Filesystem /scratch (<tt>SCRATCH</tt>).
+* <i>YY</i>: Representa o quanto está sendo utilizado da quota do projeto no Filesystem /scratch (<tt>SCRATCH</tt>).
+* <i>FF</i>: Representa a quantidade de arquivos do projeto no Filesystem /scratch (<tt>SCRATCH</tt>).
+
+OBS: A coluna <tt>quota</tt> vai sempre aparecer com <b>0</b>. Essa coluna não rempresenta o espaço de armazenamento designado para o projeto.
+
+
+<b>Utilização do usuario</b>
+
+
+```
+$ lfs quota -h -u USUARIO /scratch
+
+Disk quotas for usr USUARIO (uid NUMERO-DO-UID-DO-USUARIO):
+     Filesystem    used   quota   limit   grace   files   quota   limit   grace
+       /scratch     YY      0k      0k       -     FF       0       0       -
+```
+Onde:
+* <i>YY</i>: Representa a utilização do usuário, em relação à quota quota do projeto, no Filesystem /scratch (<tt>SCRATCH</tt>).
+* <i>FF</i>: Representa a quantidade de arquivos do usuário no Filesystem /scratch (<tt>SCRATCH</tt>).
+
+OBS¹: A coluna <tt>quota</tt> vai sempre aparecer com <b>0</b>. Essa coluna não rempresenta o espaço de armazenamento designado para o projeto.
+
+OBS²: A coluna <tt>limit</tt> vai sempre aparecer com <b>0</b>. Os usuários do SDUmont não possuem quota específica na área do projeto.
 
 [https://github.com/lncc-sered/manual-sdumont/wiki/08-%E2%80%90-Verificando-status-e-utiliza%C3%A7%C3%A3o Início]
 ----
