@@ -36,7 +36,10 @@ As senhas devem ter um período de validade inferior a '''06 (seis) meses'''.
 A conta será bloqueada após '''5 tentativas incorretas'''. As solicitações de desbloqueio deverão ser encaminhadas ao Helpdesk-SDumont, que seguirá o procedimento de validação das informações do usuário para efetuar o desbloqueio.
 
 ==Redefinição de senhas==
+<!-- Após as alteração no sistema de autenticação, em 14/05/2025, o passwd/ldappasswd não funciona corretamente, sendo possível alterar apenas através do portal.
+
 Dentro do período de validade da senha, o usuário pode alterá-la a qualquer momento. Para isso, basta utilizar o comando passwd diretamente no terminal do nó de login do SDumont, conforme descrito abaixo:
+
 ```
 [meu.usuario@sdumontXX ~]$ passwd
 Changing password for user meu.usuario.
@@ -45,13 +48,16 @@ New password:            #--- ATENÇÃO: DIGITAR A SUA NOVA SENHA
 Retype new password:     #--- ATENÇÃO: REDIGITAR A SUA NOVA SENHA
 passwd: all authentication tokens updated successfully.
 ```
-Caso o usuário tenha esquecido a senha, as solicitações de redefinição (reset) devem ser realizadas pelo próprio usuário através da intranet ou, quando esta não estiver disponível, através do Helpdesk-SDumont, que seguirá o procedimento de validação de informações do usuário para disponibilizar uma senha temporária.
 
-O portal para redefinição de senha está disponível no endereço: https://novasenhasdumont.lncc.br.
+-->
+
+As solicitações de redefinição (reset) devem ser realizadas pelo próprio usuário através através do portal disponível no endereço: https://novasenhasdumont.lncc.br.
 
 Acesse a interface, informe seu login de acesso ao SDumont, resolva o captcha e clique no botão Enviar.
 
-Os usuários devem alterar suas senhas imediatamente ao se conectarem no SDumont após uma redefinição de senha pela equipe do Helpdesk-SDumont.
+<b>ATENÇÃO:</b> Há um delay entre a alteração da senha, através do portal, e esta ser atualizada no ambiente que realiza a autenticação para a VPN e nos nós de login do SDumont. Dessa forma, solicitamos que, após a redefinição da senha, aguarde 5 minutos para tentar se autenticar no ambiente (VPN e Nós de Login).
+
+Os usuários devem alterar suas senhas imediatamente ao se conectarem no SDumont após uma <b>redefinição de senha pela equipe do Helpdesk-SDumont</b>.
 
 <b><u>*Lembre-se</u></b>: No próximo acesso após a redefinição, caso tenha salvado a senha anterior no cliente VPN, será necessário ajustar essa configuração com a nova senha redefinida ao acessar o SDumont.
 
