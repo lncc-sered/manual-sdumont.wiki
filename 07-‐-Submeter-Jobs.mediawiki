@@ -133,7 +133,7 @@ srun $EXEC
 
 Utilizando o OpenMPI 4.1.4, alocando 4 nós, utilizando 24 tarefas MPI por nó, totalizando 96 tarefas, e alterando o limite de tempo.
 
-<nowiki>*OBS</nowiki>: Por padrão, quando não especificado, o Slurm configura o WallCLock do job como a metade do limite da fila. Para alterar esse valor, basta utilizar o parâmetro <tt>--time=HH:MM:SS</tt>
+<nowiki>*OBS</nowiki>: Com exceção das filas '''*dev''', é '''obrigatório''' informar o tempo estimado de execução dos jobs. Essa configuração é feita através do parâmetro <tt>--time=HH:MM:SS</tt>. Caso o parâmetro <tt>--time</tt> não seja informado, ocorrerá o erro: <tt>error: Job submit/allocate failed: Requested time limit is invalid (missing or exceeds some limit)</tt>.
 
 Script <tt>rodarmpi.srm</tt>
 
