@@ -610,6 +610,12 @@ which python3
 python3 ./teste-tf.py
 ```
 
+'''ATENÇÃO''': O ambiente virtual CONDA '''NÃO''' deve estar carregado no momento da submissão do script. Basta de as linhas de configuração e ativação do ambiente estejam dentro do script de submissão. Você '''não deve executar''' a sequência de comando abaixo para a submissão do script:
+
+ [meu.login@sdumontX ~]$ module load anaconda3/<VERSÃO>
+ [meu.login@sdumontX ~]$ source activate $SCRATCH/conda-env/test-tf
+ [meu.login@sdumontX ~]$ sbatch SCRIPT-DE-SUBMISSAO.srm
+
 OBS: Como o exemplo acima solicou 8 GPUs (número total de GPUs disponíveis na máquina GDL), a saída deverá ser algo parecido com:
 
  [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:2', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:3', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:4', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:5', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:6', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:7', device_type='GPU')]
