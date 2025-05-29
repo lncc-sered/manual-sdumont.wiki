@@ -574,6 +574,12 @@ ou
  module load anaconda3/<VERSÃO>
  source activate $SCRATCH/conda-env
 
+'''ATENÇÃO''': O ambiente virtual CONDA '''NÃO''' deve estar carregado no momento da submissão do script. Basta de as linhas de configuração e ativação do ambiente estejam dentro do script de submissão. Você '''não deve executar''' a sequência de comando abaixo para a submissão do script:
+
+ [meu.login@sdumontX ~]$ module load anaconda3/<VERSÃO>
+ [meu.login@sdumontX ~]$ source activate $SCRATCH/conda-env
+ [meu.login@sdumontX ~]$ sbatch SCRIPT-DE-SUBMISSAO.srm
+
 [https://github.com/lncc-sered/manual-sdumont/wiki/09-%E2%80%90-FAQ Início]
 ----
 
@@ -604,6 +610,11 @@ source activate $SCRATCH/conda-env
 #executa o python
 python meu_script.py
 ```
+'''ATENÇÃO''': O ambiente virtual CONDA '''NÃO''' deve estar carregado no momento da submissão do script. Basta de as linhas de configuração e ativação do ambiente estejam dentro do script de submissão. Você '''não deve executar''' a sequência de comando abaixo para a submissão do script:
+
+ [meu.login@sdumontX ~]$ module load anaconda3/<VERSÃO>
+ [meu.login@sdumontX ~]$ source activate $SCRATCH/conda-env
+ [meu.login@sdumontX ~]$ sbatch SCRIPT-DE-SUBMISSAO.srm
 
 * Exemplo de Script utilizando um vários nós:
 ```
@@ -697,6 +708,12 @@ source activate $SCRATCH/conda-env/mpi4py
 #executa o python
 srun python -m mpi4py.bench helloworld
 ```
+
+'''ATENÇÃO''': O ambiente virtual CONDA '''NÃO''' deve estar carregado no momento da submissão do script. Basta de as linhas de configuração e ativação do ambiente estejam dentro do script de submissão. Você '''não deve executar''' a sequência de comando abaixo para a submissão do script:
+
+ [meu.login@sdumontX ~]$ module load anaconda3/<VERSÃO>
+ [meu.login@sdumontX ~]$ source activate $SCRATCH/conda-env
+ [meu.login@sdumontX ~]$ sbatch SCRIPT-DE-SUBMISSAO.srm
 
 A saída, gerada no arquivo de log do job (<tt>slurm-XXXXXXXX.out</tt>) deverá ser algo parecido com:
 ```
