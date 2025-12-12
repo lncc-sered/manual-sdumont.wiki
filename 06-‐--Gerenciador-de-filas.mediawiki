@@ -93,7 +93,7 @@ As filas de execução do Slurm são:
 
 * <sup>2</sup>: Filas especiais para jobs que necessitam de longa duração.
 
-* <sup>3</sup>: As filas sequana_cpu_bigmem* estão configuradas com nós que possuem 768 GB de memória RAM. O acesso a essas filas é exclusivo para projetos '''Premium'''.
+* <sup>3</sup>: As filas sequana_cpu_bigmem* estão configuradas com nós que possuem 768 GB de memória RAM. O acesso a essas filas está liberado para projetos '''Standard'''.
 
 * <sup>4</sup>: A fila <b>gdl</b> é destinada a utilizar o nó Bull Sequana focado em Machine Learning/Deep Learning.
 
