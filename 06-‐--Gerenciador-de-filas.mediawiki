@@ -115,6 +115,110 @@ As filas de execução do Slurm são:
 [https://github.com/lncc-sered/manual-sdumont/wiki/06-%E2%80%90--Gerenciador-de-filas Início]
 ----
 
+= Cálculo de Unidades de Alocação (UAs) no SDumont I =
+
+Para fins de alocação e contabilização de uso, pesquisadores que ganham acesso aos recursos do SDumont recebem uma cota de '''Unidades de Alocação (UA)'''. Cada UA corresponde à alocação por um recurso de um nó de computação por uma hora.
+
+Dependendo da arquitetura, o número de recursos alocados de uma fila no SDumont (núcleos no caso dos nós com CPU somente; GPUs no caso dos nós com GPU) possuem um custo associado por hora, conforme a tabela a seguir:
+
+{|
+! fila
+! custo
+! núcleos
+! gpus
+! max nós
+! limite UAs
+|-
+| sequana_cpu
+| 1
+| 192
+| 0
+| 50
+| 165888000
+|-
+| sequana_cpu_dev
+| 1
+| 96
+| 0
+| 4
+| 6635520
+|-
+| sequana_cpu_long
+| 1
+| 96
+| 0
+| 10
+| 16588800
+|-
+| sequana_cpu_bigmem
+| 1
+| 288
+| 0
+| 18
+| 89579520
+|-
+| sequana_cpu_bigmem_long
+| 1
+| 288
+| 0
+| 5
+| 24883200
+|-
+| sequana_gpu
+| 100
+| 48
+| 4
+| 21
+| 145152000
+|-
+| sequana_gpu_dev
+| 100
+| 144
+| 4
+| 4
+| 27648000
+|-
+| sequana_gpu_long
+| 100
+| 144
+| 4
+| 10
+| 69120000
+|-
+| gdl (Nós Sequana IA)
+| 100
+| 144
+| 8
+| 1
+| 13824000
+|}
+
+Ou seja:
+* O uso de '''1 core''' do nó ''somente CPU'' por '''uma hora''' custa '''1 UA'''.
+* O uso de '''1 GPU''' por '''uma hora''' custa '''100 UAs'''.
+
+A última coluna, '''limite UAs''', consiste na quantidade total de UAs que um projeto Standard consumiria, caso utilizasse de maneira ininterrupta o máximo de recursos de cada fila durante os dois anos de vigência do projeto (normal+extensão).
+
+Por exemplo, para a fila <code>sequana_gpu</code>, que possui custo igual a 100, o cálculo do limite é dado por:
+ limiteUAs = custo x núcleos ou gpus x max nós x 24 horas x 360 dias x 2 anos
+ limiteUAs = 100 x 4 x 21 x 24 x 360 x 2 = 14.5152.000 UAs
+
+Essa metodologia pode ser utilizada para obter a estimativa de UAs do projeto.
+
+Como primeiro exemplo, suponha que se espera alocar 2 nós inteiros na fila <code>sequana_gpu</code> 2hs por dia ao longo de 2 anos de projeto:
+ limiteUAs = custo x gpus x nós x 2 horas x 360 dias x 2 anos
+ limiteUAs = 100 x 4 x 2 x 2 x 360 x 2 = 1.152.000 UA
+
+Como segundo exemplo, suponha que se espera alocar 4 nós inteiros na fila <code>sequana_cpu</code> 2hs por dia ao longo de 2 anos de projeto:
+ limiteUAs = custo x cores x nós x 2 horas x 360 dias x 2 anos
+ limiteUAs = 1 x 48 x 4 x 2 x 360 x 2 = 276.480 UAs
+
+
+
+[https://github.com/lncc-sered/manual-sdumont/wiki/06-%E2%80%90--Gerenciador-de-filas Início]
+----
+
+
 =Scheduling e Wallclock=
 
 O SLURM utiliza um mecanismo de "backfill" para realizar a alocação dos jobs e iniciar sua execução. Esse mecanismo leva em consideração o tempo de duração (WallCLock) de todos os jobs e, com base nisso, calcula o tempo esperado de quando um job iniciará (entrará em execução). 
