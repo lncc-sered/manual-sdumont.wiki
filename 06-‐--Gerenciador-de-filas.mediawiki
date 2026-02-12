@@ -194,7 +194,7 @@ Dependendo da arquitetura, o número de recursos alocados de uma fila no SDumont
 |}
 
 Ou seja:
-* O uso de '''1 core''' do nó ''somente CPU'' por '''uma hora''' custa '''1 UA'''.
+* O uso de '''1 núcleo''' do nó ''somente CPU'' por '''uma hora''' custa '''1 UA'''.
 * O uso de '''1 GPU''' por '''uma hora''' custa '''100 UAs'''.
 
 A última coluna, '''limite UAs''', consiste na quantidade total de UAs que um projeto Standard consumiria, caso utilizasse de maneira ininterrupta o máximo de recursos de cada fila durante os dois anos de vigência do projeto (normal+extensão).
@@ -210,7 +210,7 @@ Como primeiro exemplo, suponha que se espera alocar 2 nós inteiros na fila <cod
  limiteUAs = 100 x 4 x 2 x 2 x 360 x 2 = 1.152.000 UA
 
 Como segundo exemplo, suponha que se espera alocar 4 nós inteiros na fila <code>sequana_cpu</code> 2hs por dia ao longo de 2 anos de projeto:
- limiteUAs = custo x cores x nós x 2 horas x 360 dias x 2 anos
+ limiteUAs = custo x núcleos x nós x 2 horas x 360 dias x 2 anos
  limiteUAs = 1 x 48 x 4 x 2 x 360 x 2 = 276.480 UAs
 
 
