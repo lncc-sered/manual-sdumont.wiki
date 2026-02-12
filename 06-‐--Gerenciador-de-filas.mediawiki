@@ -14,7 +14,6 @@ As filas de execução do Slurm são:
 ! Número máximo de nós (núcleos+ dispositivos)
 ! Número máximo de tarefas em execução por usuário
 ! Número máximo de tarefas em fila por usuário
-! Custo em Unidade de Alocação (UA)
 |-
 | sequana_cpu
 | 96
@@ -22,7 +21,6 @@ As filas de execução do Slurm são:
 | 50 (2400)
 | 4
 | 24
-| 1,0
 |-
 | sequana_cpu_dev<sup>1</sup>
 | 0:20
@@ -30,7 +28,6 @@ As filas de execução do Slurm são:
 | 4 (192)
 | 1
 | 1
-| 1,0
 |-
 | sequana_cpu_long<sup>2</sup>
 | 744 (31 dias)
@@ -38,7 +35,6 @@ As filas de execução do Slurm são:
 | 10 (480)
 | 3
 | 18
-| 1,0
 |-
 | sequana_cpu_bigmem<sup>3</sup>
 | 96
@@ -46,7 +42,6 @@ As filas de execução do Slurm são:
 | 18 (864)
 | 4
 | 24
-| 1,0
 |-
 | sequana_cpu_bigmem_long<sup>3</sup>
 | 744 (31 dias)
@@ -54,7 +49,6 @@ As filas de execução do Slurm são:
 | 5 (240)
 | 3
 | 18
-| 1,0
 |-
 | sequana_gpu
 | 96
@@ -62,7 +56,6 @@ As filas de execução do Slurm são:
 | 21 (1008+84)
 | 4
 | 24
-| 1,5
 |-
 | sequana_gpu_dev<sup>1</sup>
 | 0:20
@@ -70,7 +63,6 @@ As filas de execução do Slurm são:
 | 4 (192+16)
 | 1
 | 1
-| 1,5
 |-
 | sequana_gpu_long<sup>2</sup>
 | 744 (31 dias)
@@ -78,7 +70,6 @@ As filas de execução do Slurm são:
 | 10 (480+40)
 | 3
 | 18
-| 1,5
 |-
 | gdl<sup>4</sup> (Nós Sequana IA)
 | 48
@@ -86,7 +77,6 @@ As filas de execução do Slurm são:
 | 1 (40+8)
 | 1
 | 6
-| 2,0
 |}
 ----
 * <sup>1</sup>: Filas de desenvolvimento e teste, com limites reduzidos. Essas filas devem ser utilizadas para testar o script de submissão e a correta execução da aplicação, além de possibilitar execuções rápidas, como a preparação de arquivos de entrada. <b>A prioridade dessas filas é maior, para que os testes possam entrar em execução mais rapidamente.</b>
@@ -131,38 +121,38 @@ Dependendo da arquitetura, o número de recursos alocados de uma fila no SDumont
 |-
 | sequana_cpu
 | 1
-| 192
+| 48
 | 0
 | 50
-| 165888000
+| 41472000
 |-
 | sequana_cpu_dev
 | 1
-| 96
+| 48
 | 0
 | 4
-| 6635520
+| 3317760
 |-
 | sequana_cpu_long
 | 1
-| 96
+| 48
 | 0
 | 10
-| 16588800
+| 8294400
 |-
 | sequana_cpu_bigmem
 | 1
-| 288
+| 48
 | 0
 | 18
-| 89579520
+| 14929920
 |-
 | sequana_cpu_bigmem_long
 | 1
-| 288
+| 48
 | 0
 | 5
-| 24883200
+| 4147200
 |-
 | sequana_gpu
 | 100
@@ -173,21 +163,21 @@ Dependendo da arquitetura, o número de recursos alocados de uma fila no SDumont
 |-
 | sequana_gpu_dev
 | 100
-| 144
+| 48
 | 4
 | 4
 | 27648000
 |-
 | sequana_gpu_long
 | 100
-| 144
+| 48
 | 4
 | 10
 | 69120000
 |-
 | gdl (Nós Sequana IA)
 | 100
-| 144
+| 40
 | 8
 | 1
 | 13824000
