@@ -115,7 +115,7 @@ As filas de execução do Slurm são:
 [https://github.com/lncc-sered/manual-sdumont/wiki/06-%E2%80%90--Gerenciador-de-filas Início]
 ----
 
-= Cálculo de Unidades de Alocação (UAs) no SDumont I =
+= Cálculo de Unidades de Alocação (UAs) =
 
 Para fins de alocação e contabilização de uso, pesquisadores que ganham acesso aos recursos do SDumont recebem uma cota de '''Unidades de Alocação (UA)'''. Cada UA corresponde à alocação por um recurso de um nó de computação por uma hora.
 
