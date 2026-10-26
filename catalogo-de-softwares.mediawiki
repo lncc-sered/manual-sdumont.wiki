@@ -64,7 +64,7 @@ Versão: 1.0
 |[https://github.com/lncc-sered/manual-sdumont/wiki/Rosetta-Commons-and-PyRosetta EM CONSTRUÇÃO]
 |-
 |SIESTA
-|
+|CPU e GPU
 |[https://github.com/lncc-sered/manual-sdumont/wiki/SIESTA EM CONSTRUÇÃO]
 |-
 |TENSORFLOW
