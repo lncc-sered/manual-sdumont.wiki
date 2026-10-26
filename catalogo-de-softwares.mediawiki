@@ -17,19 +17,19 @@ Versão: 1.0
 |-
 |AMBER/AMBERTOOLS
 |CPU e GPU
-|[https://github.com/lncc-sered/manual-sdumont/wiki/AMBER Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/AMBER EM CONSTRUÇÃO]
 |-
 |CP2K
 |GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/CP2K Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/CP2K EM CONSTRUÇÃO]
 |-
 |Enroot + Pyxis
 |CPU e GPU
-|[https://github.com/lncc-sered/manual-sdumont/wiki/enroot+pyxis Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/enroot+pyxis EM CONSTRUÇÃO]
 |-
 |GROMACS
 |CPU e GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/GROMACS Exemplo]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/GROMACS EM CONSTRUÇÃO]
 |-
 |Hide & Seek: Cosmology Research
 |CPU
@@ -37,15 +37,15 @@ Versão: 1.0
 |-
 |Hide & Seek: FoldSeek
 |CPU e GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/foldseek Exemplo]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/foldseek EM CONSTRUÇÃO]
 |-
 |LAMMPS
 |GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/LAMMPS Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/LAMMPS EM CONSTRUÇÃO]
 |-
 |NAMD (NAnoscale Molecular Dynamics)
 |GPU e GPU GH200
-|[https://github.com/lncc-sered/manual-sdumont/wiki/NAMD Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/NAMD EM CONSTRUÇÃO]
 |-
 |Open OnDemand
 |Todas as arquiteturas
@@ -53,27 +53,27 @@ Versão: 1.0
 |-
 |ORCA
 |CPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/ORCA Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/ORCA EM CONSTRUÇÃO]
 |-
 |Quantum Espresso
 |CPU e GPU
-|[https://github.com/lncc-sered/manual-sdumont/wiki/Quantum-Espresso Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/Quantum-Espresso EM CONSTRUÇÃO]
 |-
 |Rosetta/PyRosetta
 |CPU
-|[https://github.com/lncc-sered/manual-sdumont/wiki/Rosetta-Commons-and-PyRosetta Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/Rosetta-Commons-and-PyRosetta EM CONSTRUÇÃO]
 |-
 |SIESTA
 |
-|[https://github.com/lncc-sered/manual-sdumont/wiki/SIESTA Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/SIESTA EM CONSTRUÇÃO]
 |-
 |TENSORFLOW
 |GPU e GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/TensorFlow Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/TensorFlow EM CONSTRUÇÃO]
 |-
 |PyTorch
 |CPU E GPU 
-|[https://github.com/lncc-sered/manual-sdumont/wiki/PyTorch Exemplos]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/PyTorch EM CONSTRUÇÃO]
 |-
 |}
 
