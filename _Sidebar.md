@@ -9,3 +9,4 @@
 * [Verificando status e utilização](https://github.com/lncc-sered/manual-sdumont/wiki/08-%E2%80%90-Verificando-status-e-utiliza%C3%A7%C3%A3o)
 * [FAQ](https://github.com/lncc-sered/manual-sdumont/wiki/09-%E2%80%90-FAQ)
 * [Programa Embaixadores](https://github.com/lncc-sered/manual-sdumont/wiki/10-%E2%80%90-Programa-Embaixadores)
+* [Catálogo de Softwares](https://github.com/lncc-sered/manual-sdumont/wiki/catalogo-de-softwares)
