@@ -33,7 +33,7 @@ Versão: 1.0
 |-
 |Hide & Seek: Cosmology Research
 |CPU
-|[https://github.com/lncc-sered/manual-sdumont/wiki/Hide-and-Seek-%E2%80%90-Cosmology-Research-Group-ETH-Zurich Exemplo]
+|[https://github.com/lncc-sered/manual-sdumont/wiki/Hide-and-Seek-%E2%80%90-Cosmology-Research-Group-ETH-Zurich EM CONSTRUÇÃO]
 |-
 |Hide & Seek: FoldSeek
 |CPU e GPU 
